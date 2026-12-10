@@ -5,18 +5,18 @@
 
 ## Cấm 1
 
-- Không được: Không dùng mô hình AI phân tích khuôn mặt, giọng nói hay dữ liệu sinh trắc từ bản ghi âm tổng đài hoặc camera cabin để suy luận cảm xúc, mức bực bội hay thái độ của tài xế và nhân viên nhằm xếp ưu tiên cuốc, thưởng hoặc kỷ luật (ngoại lệ duy nhất là phát hiện buồn ngủ, mất tập trung vì an toàn đã được Ủy ban Quản trị AI duyệt riêng).
-- Vì sao: Suy luận cảm xúc tại nơi làm việc bị cấm theo EU AI Act Điều 5(1)(f) khi mở rộng sang Ba Lan, thiếu độ tin cậy khoa học trước tiếng ồn giao thông và giọng vùng miền, đồng thời trực tiếp tạo phân biệt đối xử lên thu nhập tài xế.
-- Kiểm bằng cách: Phòng Rủi ro AI sàng lọc ở phiếu tiếp nhận (EV-HS) trước khi xây hoặc mua; Nhóm Kiểm định mô hình rà soát danh sách biến và đầu ra khi kiểm định (EV-KD); Kiểm toán nội bộ đối chiếu nhật ký kết nối API nhà cung cấp với sổ đăng ký AI hằng năm.
+- Không được: dùng điểm của DriverFast (hay bất kỳ mô hình chấm hồ sơ nào) để tự động từ chối hồ sơ ứng tuyển tài xế khi chưa có nhân viên tuyển dụng xem lại và ký quyết định cuối.
+- Vì sao: quyết định từ chối chạm tới việc làm và thu nhập của ứng viên (R3b, EU AI Act Phụ lục III điểm 4(a)); nếu mô hình sai, ứng viên không biết và không có ai để khiếu nại, như vụ trợ cấp chăm sóc trẻ ở Hà Lan.
+- Kiểm bằng cách: ở phiếu tiếp nhận, Phòng Rủi ro AI xem trường "Ai dùng kết quả, dùng thế nào" có ghi người quyết định cuối không; khi kiểm toán, đối chiếu nhật ký quyết định của DriverFast: mỗi hồ sơ bị từ chối phải có mã nhân viên tuyển dụng đã duyệt.
 
 ## Cấm 2
 
-- Không được: Không đưa dân tộc, tôn giáo, quốc tịch hoặc các biến thay thế cho chúng (như quê quán, họ, nơi sinh trên CCCD) vào đặc trưng huấn luyện hay quyết định của mọi mô hình về tài xế và khách hàng như DriverFast, SafeScore, BonusFit hay PayLater.
-- Vì sao: Ngăn tái diễn phân biệt đối xử hệ thống như vụ trợ cấp chăm sóc trẻ ở Hà Lan (bị phạt 2,75 triệu EUR), đi xa hơn sàn luật để giữ thuộc tính nhạy cảm tách riêng chỉ phục vụ kiểm định công bằng (EV-CB) theo quy tắc Ngày 7.
-- Kiểm bằng cách: Nhóm Kiểm định mô hình kiểm tra danh sách biến trong Datasheet (EV-DS), Model Card (EV-MC) và mã nguồn tiền xử lý trước khi ký báo cáo kiểm định độc lập (EV-KD), và kiểm tra lại mỗi khi nâng cấp phiên bản mô hình.
+- Không được: đưa ảnh khuôn mặt, vector khuôn mặt của tài xế thu từ FaceCheck vào bất kỳ mô hình hay công cụ AI nào khác ngoài việc xác thực tài xế trước ca, kể cả để thử nghiệm hay để nhà cung cấp huấn luyện lại mô hình.
+- Vì sao: đây là dữ liệu sinh trắc, chỉ được thu cho một mục đích là xác thực; dùng lại cho mục đích khác (chấm thái độ, nhận dạng ngoài ca) vượt phạm vi tài xế đã đồng ý và có thể chạm vào CM1, CM4.
+- Kiểm bằng cách: ở phiếu tiếp nhận, mọi đề xuất có cột sinh trắc là Có phải ghi rõ nguồn ảnh; khi kiểm định, xem danh sách biến và nguồn dữ liệu huấn luyện; khi kiểm toán, rà nhật ký truy cập kho ảnh FaceCheck và hợp đồng với nhà cung cấp.
 
 ## Cấm 3
 
-- Không được: Không dùng điểm của hệ thống AI (như SafeScore, FaceCheck, DriverFast) để tự động khóa tài khoản tài xế, tự động từ chối hồ sơ khi chưa có người xem lại trong 24 giờ, và không thu thập dữ liệu mạng xã hội hay danh bạ ngoài nền tảng CaseCo để chấm điểm quyết định quyền làm việc hay dùng dịch vụ.
-- Vì sao: Quyết định tự động hoàn toàn không có con người xem lại gây thiệt hại sinh kế khó đảo ngược khi mô hình sai, còn chấm điểm xã hội từ hành vi ngoài nền tảng vi phạm mục đích thu thập dữ liệu (Luật 91/2025 Điều 3) và bị cấm theo EU AI Act Điều 5(1)(c).
-- Kiểm bằng cách: Phòng Rủi ro AI kiểm tra phiếu tiếp nhận (EV-HS) và tài liệu thiết kế giám sát của con người (EV-CN) trước khi trình phê duyệt; Kiểm toán nội bộ rà soát mẫu nhật ký khóa tài khoản, thời gian xử lý khiếu nại 24 giờ và danh sách nguồn dữ liệu trên production hằng quý.
+- Không được: dùng giờ trực tuyến, số giờ lái liên tục hay dấu hiệu mệt mỏi của từng tài xế làm biến để đặt mục tiêu số chuyến hoặc mức thưởng (BonusFit, SafeScore) theo cách khiến tài xế phải lái quá giờ lái an toàn mới đạt thưởng.
+- Vì sao: thưởng cá nhân hóa dựa trên mức "nhạy với tiền" có thể đẩy tài xế lái khi đã mệt mà họ không nhận ra, gây nguy hiểm cho chính tài xế và hành khách; đây là dạng thao túng CM5 gắn với hệ thống thưởng của CaseCo.
+- Kiểm bằng cách: ở bước kiểm định, Nhóm Kiểm định đối chiếu danh sách biến của mô hình thưởng và kiểm tra mục tiêu đề xuất không vượt trần số chuyến tính theo giờ lái an toàn; sau khi chạy, báo cáo giám sát theo dõi tỷ lệ tài xế lái quá giờ trong tuần có mục tiêu cá nhân.
